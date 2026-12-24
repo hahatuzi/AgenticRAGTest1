@@ -1,18 +1,18 @@
 ## 目录
 
-1. [一项目说明](#一项目说明)
-2. [二RAG流程](#二RAG流程)
-3. [三功能特性](#三功能特性)
-4. [四项目结构](#四项目结构)
-5. [五数据集说明](#五数据集说明)
-6. [六native rag实现流程](#六native_rag实现流程)
-7. [七agentic rag实现流程](#七agentic_rag实现流程)
-8. [八测试问题集](#八测试问题集)
+[一项目说明](#一项目说明)
+[二RAG流程](#二RAG流程)
+[三功能特性](#三功能特性)
+[四项目结构](#四项目结构)
+[五数据集说明](#五数据集说明)
+[六native rag实现流程](#六native_rag实现流程)
+[七agentic rag实现流程](#七agentic_rag实现流程)
+[八测试问题集](#八测试问题集)
 
 ## 一、项目说明
 此项目是根据github上astordu该作者的项目来搭建的，实现流程基本一致。
-[参考项目]https://github.com/astordu/rag_agent
-[作者原视频讲解链接]https://www.bilibili.com/video/BV1EfAZe8E7t/?vd_source=38bfdc0422e130e7437cc395020dbdd6
+- [参考项目]https://github.com/astordu/rag_agent
+- [作者原视频讲解链接]https://www.bilibili.com/video/BV1EfAZe8E7t/?vd_source=38bfdc0422e130e7437cc395020dbdd6
 
 ## 二、RAG流程
 西游记白话文 → etl.py → split_chunk.py → native_rag.py/或者/agent_rag.py
